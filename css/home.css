@@ -10,6 +10,7 @@
 body {
     background-image: url("../assets/img/random-string-generator.jpg");
     background-size: 100%;
+    background-blend-mode: color-dodge;
 }
 
 .preview__description {

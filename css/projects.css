@@ -9,14 +9,15 @@
     border-radius: 10px;
 }
 .main__projects {
-    padding: 10px;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, 540px);
+    justify-content: center;
+    gap: 20px;
 }
 .main {
     height: 10000px;
     width: 81vw !important;
 }
 #search {
-    position: relative;
     width: 400px;
-    right: 50px;
 }
